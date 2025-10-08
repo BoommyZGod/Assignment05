@@ -1,0 +1,64 @@
+#Topic {
+    border: 2px solid #333;
+    padding: 16px;
+    width: fit-content;
+    margin: 20px auto;
+    text-align: center;
+    border-radius: 10px;
+    background: wheat;
+    font-size: 50px;
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+}
+
+#Topic img {
+    display: block;
+    margin: 10px auto 0 auto;
+    max-width: 350px;
+    height: auto;
+    border-radius: 8px;
+}
+#Top{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Arial Black', sans-serif;
+    border: 2px solid #333;
+    padding: 16px;
+    width: fit-content;
+    margin: 20px auto;
+    border-radius: 10px;
+    background: wheat;
+}
+#Reply1, #Reply2 {
+   font-size: 30px;
+   font-family: 'Arial Black', sans-serif;
+   border: 2px solid #333;
+   width: fit-content;
+   margin-left: 10px;
+   padding: 16px;
+   border-radius: 10px;
+   background: wheat;
+}
+#message {
+    width: 600px;
+    height: 120px;
+    font-size: 24px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    margin: 20px 0;
+    resize: both; 
+}
+button {
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    padding: 12px 36px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    background: white;
+    margin: 10px 10px 0 0;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:hover {
+    background: green;
+}
